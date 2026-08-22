@@ -66,5 +66,12 @@ https://www.kaggle.com/datasets/davidfuenteherraiz/messy-imdb-dataset - David Fu
  - Cleaned_IMDB_dataset.csv - Cleaned dataset
  - IMDb_Analysis.xlsx - Excel analysis, PivotTables and dashboard
  - README.md -Project documentation
+
+## Dashboard
+- Dashboard_A.png
+- Dashboard_B.png
+- Dashboard_C.png
+  IMDb Movie Analysis Dashboard
+  
 ## Conclusion
  This project demonstrates how Excel can be used to clean a messy dataset, investigate business questions, identify patterns and communicate insights  through data visualization.
